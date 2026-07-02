@@ -42,3 +42,12 @@ CREATE TABLE detalhes_usuarios (
     endereco TEXT,
     CONSTRAINT fk_usuario FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE
 );
+
+// atualizar uma informação em um campo deuma coluna específica (pelo usuario_id)
+UPDATE detalhes_usuarios
+SET telefone = 511111111111111
+WHERE usuario_id = 5
+
+// atualizar todos os dados de uma mesma coluna (deixando todos os campos com o mesmo valor)
+UPDATE nome_da_tabela
+SET nome_do_campo_novo = 'Valor Padrão';
